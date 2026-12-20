@@ -1,0 +1,6 @@
+{
+  "name": "RushGuard AI",
+  "description": "Multi-Agent Two-Wheeler Safety Co-Pilot with smart helmet check, interactive ride simulator, 4 safety agents, voice/vibration alerts, 112 SOS, and Safe Rider rewards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
